@@ -10,7 +10,7 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=rojan-hamdy&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" alt="Rojan Hamdy's GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=rojan-hamdy&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&v=2" alt="Rojan Hamdy's GitHub Stats" />
 </p>
 
 
